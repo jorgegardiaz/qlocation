@@ -14,10 +14,11 @@ By default the overlap is computed EXACTLY with the statevector (no
 sampling noise), useful for validating the physics. Passing `shots > 0`
 emulates the sampling noise of the ancilla.
 """
+
 from __future__ import annotations
 
 import numpy as np
-from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister
+from qiskit import QuantumCircuit, QuantumRegister
 from qiskit.quantum_info import Statevector
 
 
@@ -59,8 +60,9 @@ def build_swap_test(a: np.ndarray, b: np.ndarray) -> tuple[QuantumCircuit, int]:
     return qc, n
 
 
-def overlap(a: np.ndarray, b: np.ndarray, shots: int = 0,
-            seed: int | None = None) -> float:
+def overlap(
+    a: np.ndarray, b: np.ndarray, shots: int = 0, seed: int | None = None
+) -> float:
     """Estimates |<a|b>|^2 between two real vectors via the SWAP test.
 
     shots = 0  -> exact result (statevector).
