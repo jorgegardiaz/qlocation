@@ -121,6 +121,7 @@ def plot_error_vs_k(errors_all: dict[str, dict[int, np.ndarray]], path: Path):
     fig.suptitle("Quantum WkNN (SWAP test) - BLE positioning")
     fig.tight_layout()
     fig.savefig(path, dpi=130)
+    fig.savefig(path.with_suffix(".pdf"))   # vector version for the paper
     plt.close(fig)
 
 
@@ -164,7 +165,7 @@ def main():
         wr.writerows(summary_rows)
 
     plot_error_vs_k(errors_all, OUTPUT_DIR / "error_vs_k.png")
-
+    plot_error_vs_k(errors_all, OUTPUT_DIR / "error_vs_k.pdf")
     print(f"\nCSVs and plot written to: {OUTPUT_DIR}")
 
 
