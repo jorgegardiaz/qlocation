@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "qlocation"
+abstract: >-
+  Qiskit implementation of the distance metrics used by the WkNN (Weighted
+  k-Nearest Neighbors) algorithm, computed quantumly via the SWAP test,
+  applied to indoor positioning through RSSI fingerprinting of BLE beacons.
+authors:
+  - family-names: Garcia-Diaz
+    given-names: Jorge
+version: 0.1.0
+date-released: "2026-07-12"
+url: "https://github.com/jorgegardiaz/qlocation"
+repository-code: "https://github.com/jorgegardiaz/qlocation"
+license: MIT
